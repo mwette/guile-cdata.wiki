@@ -1,22 +1,4 @@
 <html>
-<head>
-<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-<!-- Copyright (C) 2024-2025 - Matthew Wette
-
-Permission is granted to copy, distribute and/or modify this document
-under the terms of the GNU Free Documentation License, Version 1.3 or
-any later version published by the Free Software Foundation; with no
-Invariant Sections, no Front-Cover Texts, and no Back-Cover Texts.  A
-copy of the license is included with the distribution as COPYING.DOC. -->
-<title>The C-data Module for Guile</title>
-
-<meta name="description" content="The C-data Module for Guile">
-<meta name="keywords" content="The C-data Module for Guile">
-<meta name="resource-type" content="document">
-<meta name="distribution" content="global">
-<meta name="Generator" content="texi2any">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-
 <link href="#Top" rel="start" title="Top">
 <link href="dir.html#Top" rel="up" title="(dir)">
 <link href="#Introduction" rel="next" title="Introduction">
@@ -30,15 +12,7 @@ strong.def-name {font-family: monospace; font-weight: bold; font-size: larger}
 -->
 </style>
 
-
-</head>
-
 <body lang="en">
-
-
-
-
-
 
 <div class="top-level-extent" id="Top">
 <div class="nav-panel">
