@@ -1,16 +1,4 @@
 <html>
-<link href="#Top" rel="start" title="Top">
-<link href="dir.html#Top" rel="up" title="(dir)">
-<link href="#Introduction" rel="next" title="Introduction">
-<link href="dir.html#Top" rel="prev" title="(dir)">
-<style type="text/css">
-<!--
-a.copiable-link {visibility: hidden; text-decoration: none; line-height: 0em}
-div.example {margin-left: 3.2em}
-span:hover a.copiable-link {visibility: visible}
-strong.def-name {font-family: monospace; font-weight: bold; font-size: larger}
--->
-</style>
 
 <body lang="en">
 
